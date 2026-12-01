@@ -20,10 +20,11 @@ let g:colors_name = 'redish'
 " COLORS "
 """"""""""
 
+let g:redish_transparent = 1
 if exists("g:redish_transparent") && g:redish_transparent == 1
     let s:normal_bg           = [ 'NONE', 'NONE' ]
 else
-    let s:normal_bg           = [ '#111111', '235' ]
+    let s:normal_bg           = [ '#000000', '0' ]
 endif
 
 let s:normal_fg           = [ '#C2C2C2', 250 ] " 250 249

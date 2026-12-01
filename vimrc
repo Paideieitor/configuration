@@ -1,5 +1,7 @@
 source $VIMRUNTIME/defaults.vim
 
+colorscheme redish
+
 " Move between windows
 nnoremap <C-h> <C-w>h
 nnoremap <C-j> <C-w>j

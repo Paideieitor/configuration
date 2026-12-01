@@ -6,7 +6,7 @@
 
 xwayland enable
 
-font pango: FiraMono Medium 12
+font pango: Monospace 16
 
 ### Variables
 #
@@ -35,6 +35,12 @@ output * bg reshiram.png fill
 #
 default_border pixel 4
 default_floating_border normal
+#
+# Colors
+#
+client.focused #000000 #000000 #000000 #C82828
+client.unfocused #000000 #202020 #000000
+client.focused_inactive #202020 #000000 #000000
 #
 # Example configuration:
 #
