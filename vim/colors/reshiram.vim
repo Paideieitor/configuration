@@ -13,24 +13,24 @@ let g:colors_name = "reshiram"
 
 
 " Define reusable colorvariables.
-let s:bg="#000000"
-let s:fg="#ffffff"
-let s:fg2="#ebebeb"
-let s:fg3="#d6d6d6"
-let s:fg4="#c2c2c2"
-let s:bg2="#141414"
-let s:bg3="#292929"
-let s:bg4="#3d3d3d"
-let s:keyword="#a51d2d"
-let s:builtin="#63452c"
-let s:const= "#99c1f1"
-let s:comment="#808080"
-let s:func="#f66151"
-let s:str="#b60043"
-let s:type="#ff7800"
-let s:var="#bfa08e"
-let s:warning="#ff0000"
-let s:warning2="#ff8800"
+let s:bg=["#000000", 0]
+let s:fg=["#ffffff", 0]
+let s:fg2=["#ebebeb", 0]
+let s:fg3=["#d6d6d6", 0]
+let s:fg4=["#c2c2c2", 0]
+let s:bg2=["#141414", 0]
+let s:bg3=["#292929", 0]
+let s:bg4=["#3d3d3d", 0]
+let s:keyword=["#a51d2d", 0]
+let s:builtin=["#63452c", 0]
+let s:const=[ "#99c1f1", 0]
+let s:comment=["#808080", 0]
+let s:func=["#f66151", 0]
+let s:str=["#b60043", 0]
+let s:type=["#ff7800", 0]
+let s:var=["#bfa08e", 0]
+let s:warning=["#ff0000", 0]
+let s:warning2=["#ff8800", 0]
 
 exe 'hi Normal guifg='s:fg' guibg='s:bg
 exe 'hi Cursor guifg='s:bg' guibg='s:fg
