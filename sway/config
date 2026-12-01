@@ -22,10 +22,6 @@ set $term footclient
 # Your preferred application launcher
 set $menu wofi --show run
 
-### Audio server
-exec gentoo-pipewire-launcher restart &
-### Notification daemon
-exec mako
 ### Terminal server
 exec foot --server
 
@@ -65,10 +61,12 @@ default_floating_border normal
 #
 focus_follows_mouse yes
 #
+# Start IME
+exec_always --no-startup-id fcitx5
 # Set the spanish keyboard layout
     input * {
         xkb_layout "es"
-        xkb_variant "nodeadkeys"
+        xkb_variant ""
     }
 # Example configuration:
 #
