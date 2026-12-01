@@ -80,7 +80,7 @@ button:hover {
 
 #battery {
     background-color: #303030;
-    color: #000000;
+    color: #ffffff;
 }
 
 #battery.charging, #battery.plugged {
